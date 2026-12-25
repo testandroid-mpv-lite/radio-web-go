@@ -1,0 +1,12 @@
+# Скомпилированные бинарные файлы
+radio-web-go
+radio-web-go.exe
+*.exe
+
+# Пользовательский список станций
+stations.txt
+
+# Системные и IDE файлы
+.DS_Store
+.vscode/
+.idea/
