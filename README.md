@@ -2,7 +2,7 @@
 
 Лёгкий веб-интерфейс на Go для управления воспроизведением интернет-радио и аудиопотоков через `mpv` (по JSON IPC сокету). Вся статика (`index.html`) встраивается прямо в исполняемый файл при сборке.
 
-<img width="1907" height="865" alt="Без имени" src="https://github.com/user-attachments/assets/35fbdc08-e7f2-4deb-a3b9-b3bf477b6871" />
+![Интерфейс MPV Radio](https://github.com/user-attachments/assets/35fbdc08-e7f2-4deb-a3b9-b3bf477b6871)
 
 ## Возможности
 - Воспроизведение сохранённых радиостанций в один клик
