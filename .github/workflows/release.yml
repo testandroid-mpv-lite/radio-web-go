@@ -42,7 +42,23 @@ jobs:
         run: |
           go build -ldflags="-s -w" -o radio-web-go-${{ matrix.goos }}-${{ matrix.goarch }}${{ matrix.ext }} .
 
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: radio-web-go-${{ matrix.goos }}-${{ matrix.goarch }}
+          path: radio-web-go-${{ matrix.goos }}-${{ matrix.goarch }}${{ matrix.ext }}
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+
       - name: Upload to Release
         uses: softprops/action-gh-release@v2
         with:
-          files: radio-web-go-${{ matrix.goos }}-${{ matrix.goarch }}${{ matrix.ext }}
+          files: dist/*
