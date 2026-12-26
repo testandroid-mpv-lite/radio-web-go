@@ -26,17 +26,20 @@ go build -o radio-web-go .
 
 ## Запуск
 
-1. Запустите `mpv` в фоновом режиме без видео с включённым IPC-сокетом:
-```bash
-mpv --no-video --idle --input-ipc-server=/tmp/radio-mpv.sock
+1. Запустите `mpv` (или минималистичную ALSA-сборку **[mpv-radio](https://github.com)** без видео и Lua) в фоновом режиме с включённым IPC-сокетом:
+
+```sh
+mpv-radio --no-video --idle --input-ipc-server=/tmp/radio-mpv.sock
 ```
 
 2. Запустите веб-сервер:
-```bash
+
+```sh
 ./radio-web-go
 ```
 
 3. Откройте в браузере: `http://localhost:9191`
+
 
 ### Флаги запуска
 - `-sock` — путь к IPC-сокету `mpv` (по умолчанию `/tmp/radio-mpv.sock`)
