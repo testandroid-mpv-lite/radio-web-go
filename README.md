@@ -26,7 +26,7 @@ go build -o radio-web-go .
 
 ## Запуск
 
-1. Запустите `mpv` (или минималистичную ALSA-сборку **[mpv-radio](https://github.com)** без видео и Lua) в фоновом режиме с включённым IPC-сокетом:
+1. Запустите `mpv` (или минималистичную ALSA-сборку **[mpv-radio]** без видео и Lua) в фоновом режиме с включённым IPC-сокетом:
 
 ```sh
 mpv-radio --no-video --idle --input-ipc-server=/tmp/radio-mpv.sock
@@ -50,3 +50,6 @@ mpv-radio --no-video --idle --input-ipc-server=/tmp/radio-mpv.sock
 ```bash
 ./radio-web-go -sock /tmp/my-mpv.sock -list my-stations.txt -addr :8080
 ```
+
+
+[mpv-radio]: https://github.com/testandroid-mpv-lite/mpv-radio
